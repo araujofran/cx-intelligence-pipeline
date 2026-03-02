@@ -1,0 +1,29 @@
+# Arquivos de Teste e Temporários
+t.py
+Nova pasta/
+backup/
+BACKUP2/
+
+# Pastas de Dados Locais (Não suba dados sensíveis de clientes para o GitHub!)
+audios/
+transcricoes/
+enredo_emocoes/
+monitoria_cx/
+unidos/
+report_analises/
+report_analises_resumo/
+report_chaves_valor/
+excel_consolidado/
+passo10_email_enviado/
+
+# Arquivos Legados do R (Opcional: remova essas linhas se quiser subir os códigos em R como histórico)
+*.R
+*.xlsx
+*.pptx
+passo*/
+
+# Python Cache e Ambientes Virtuais
+__pycache__/
+*.pyc
+venv/
+.env
